@@ -1,0 +1,281 @@
+uid,accession,start,stop,exons,span_vs_gene,mapping_status,stratum,review_status,title,retrieved
+150071,VCV000150071,33247944,33273382,,0.0,maps outside coding exons,excluded_noncoding,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:33247944-33273382)x1,2026-08-14
+151854,VCV000151854,31564763,31571376,,0.0,maps outside coding exons,excluded_noncoding,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31564763-31571376)x1,2026-08-14
+153910,VCV000153910,31194383,31200627,,0.0,maps outside coding exons,excluded_noncoding,no assertion criteria provided,GRCh38/hg38 Xp21.2(chrX:31194383-31200627)x0,2026-08-14
+4796402,VCV004796402,32038883,32207590,,0.1,maps outside coding exons,excluded_noncoding,"criteria provided, single submitter",GRCh38/hg38 Xp21.1(chrX:32038883-32207590)x0,2026-08-14
+253476,VCV000253476,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31766614-31896429)x0,2026-08-14
+253489,VCV000253489,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp22.33-21.1(chrX:71267-35809046)x1,2026-08-14
+253492,VCV000253492,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp22.33-q28(chrX:71267-155255839)x1,2026-08-14
+253495,VCV000253495,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp22.33-q28(chrX:71267-155224766)x1,2026-08-14
+253571,VCV000253571,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp22.33-11.21(chrX:70297-58066465)x1,2026-08-14
+253586,VCV000253586,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31766614-31855217)x0,2026-08-14
+253594,VCV000253594,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31836968-31945018)x1,2026-08-14
+253600,VCV000253600,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31986184-31986956)x1,2026-08-14
+393835,VCV000393835,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:32349168-32534563)x0,2026-08-14
+394013,VCV000394013,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-q28(chrX:71267-155255792)x1,2026-08-14
+394052,VCV000394052,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:32035638-32077563)x1,2026-08-14
+394556,VCV000394556,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31683623-31766614)x0,2026-08-14
+394672,VCV000394672,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-q28(chrX:318707-155224707)x1,2026-08-14
+395687,VCV000395687,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-q28(chrX:70297-155255792),2026-08-14
+395718,VCV000395718,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-q28(chrX:70297-155246585)x1,2026-08-14
+441856,VCV000441856,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-11.21(chrX:168546-57683964)x1,2026-08-14
+441968,VCV000441968,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-11.21(chrX:168564-57413442)x1,2026-08-14
+442067,VCV000442067,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-11.21(chrX:168546-57504183)x1,2026-08-14
+442162,VCV000442162,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-11.21(chrX:168546-55240087)x1,2026-08-14
+442354,VCV000442354,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-q13.3(chrX:168546-74549686),2026-08-14
+442714,VCV000442714,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31951570-32096169)x0,2026-08-14
+442724,VCV000442724,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-q28(chrX:168547-151304063)x1,2026-08-14
+442790,VCV000442790,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-21.1(chrX:168546-37515849)x1,2026-08-14
+442815,VCV000442815,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31627576-31785116)x1,2026-08-14
+442954,VCV000442954,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31844447-31897253)x1,2026-08-14
+443028,VCV000443028,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-11.21(chrX:168546-54996659)x1,2026-08-14
+443212,VCV000443212,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31949273-32079092)x1,2026-08-14
+443322,VCV000443322,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-11.1(chrX:168546-58527164)x1,2026-08-14
+443384,VCV000443384,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:32077637-32237871)x0,2026-08-14
+443414,VCV000443414,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31923771-32043955)x0,2026-08-14
+443504,VCV000443504,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.2-q28(chrX:31088082-155233731)x1,2026-08-14
+443634,VCV000443634,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-21.1(chrX:168546-35841052)x1,2026-08-14
+443946,VCV000443946,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-q23(chrX:168547-112474026)x1,2026-08-14
+443949,VCV000443949,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31637969-31894898)x0,2026-08-14
+564695,VCV000564695,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-11.3(chrX:168546-43248706)x1,2026-08-14
+564696,VCV000564696,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-11.23(chrX:168546-46908284)x1,2026-08-14
+564814,VCV000564814,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.2(chrX:31243134-31268055)x0,2026-08-14
+564816,VCV000564816,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31674088-31904904)x0,2026-08-14
+564817,VCV000564817,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31684915-31723599)x0,2026-08-14
+564818,VCV000564818,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31715431-31814158)x0,2026-08-14
+564819,VCV000564819,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31880951-32082537)x0,2026-08-14
+564820,VCV000564820,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:32088638-32133235)x1,2026-08-14
+564821,VCV000564821,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:32127366-32222495)x0,2026-08-14
+564822,VCV000564822,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:32765462-32891720)x0,2026-08-14
+564823,VCV000564823,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:32769117-32803733)x1,2026-08-14
+564824,VCV000564824,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:33129534-33149704)x1,2026-08-14
+564825,VCV000564825,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:33238561-33269759)x0,2026-08-14
+585230,VCV000585230,,,,,no GRCh38 coordinates,excluded_unmapped,no classification provided,GRCh37/hg19 Xp21.1(chrX:32232129-32536506)x1,2026-08-14
+624538,VCV000624538,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31815807-31875058)x0,2026-08-14
+625643,VCV000625643,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31853996-31855256),2026-08-14
+625644,VCV000625644,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32235149-32459424),2026-08-14
+625788,VCV000625788,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32466518-32928163),2026-08-14
+625789,VCV000625789,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32587530-32719171),2026-08-14
+638115,VCV000638115,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp22.33-11.22(chrX:60814-50519984)x1,2026-08-14
+684963,VCV000684963,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-11.4(chrX:168546-38054739)x1,2026-08-14
+685565,VCV000685565,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-q11.1(chrX:168546-61877279)x1,2026-08-14
+686970,VCV000686970,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.12-21.1(chrX:20925922-35511818)x1,2026-08-14
+688137,VCV000688137,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-q28(chrX:168546-155233731)x1,2026-08-14
+813307,VCV000813307,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31792077-31893490),2026-08-14
+816270,VCV000816270,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-11.21(chrX:539722-55509385)x1,2026-08-14
+816329,VCV000816329,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31761311-31869309)x1,2026-08-14
+816330,VCV000816330,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31766645-31923633)x1,2026-08-14
+816331,VCV000816331,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31795363-31982230)x0,2026-08-14
+816332,VCV000816332,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31855684-32157553)x0,2026-08-14
+816333,VCV000816333,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31952389-31982482)x0,2026-08-14
+816334,VCV000816334,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32057741-32103997)x1,2026-08-14
+816335,VCV000816335,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:32455259-32791566)x0,2026-08-14
+816336,VCV000816336,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:32458016-32593856)x1,2026-08-14
+816337,VCV000816337,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1-11.3(chrX:32849282-43713387)x1,2026-08-14
+816622,VCV000816622,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-21.1(chrX:168546-34753512)x1,2026-08-14
+872026,VCV000872026,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.2(chrX:31187560-31187718)x0,2026-08-14
+872027,VCV000872027,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31791729-31986631)x1,2026-08-14
+872028,VCV000872028,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31854835-31893490)x0,2026-08-14
+973052,VCV000973052,,,,,no GRCh38 coordinates,excluded_unmapped,no classification provided,GRCh37/hg19 Xp21.1(chrX:32173956-32431534)x0,2026-08-14
+979783,VCV000979783,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31795363-31959887)x0,2026-08-14
+979784,VCV000979784,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31889651-32057692)x0,2026-08-14
+979785,VCV000979785,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31778982-32076838)x1,2026-08-14
+979786,VCV000979786,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31962955-32746089)x0,2026-08-14
+979787,VCV000979787,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31713409-31761739)x0,2026-08-14
+979788,VCV000979788,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31723063-31826814)x1,2026-08-14
+979789,VCV000979789,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:32755325-32814196)x0,2026-08-14
+980269,VCV000980269,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.3-21.1(chrX:28309706-31853992)x1,2026-08-14
+983193,VCV000983193,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-11.21(chrX:219609-55466476)x1,2026-08-14
+988941,VCV000988941,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31593373-31906309)x0,2026-08-14
+992647,VCV000992647,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-11.21(chrX:168546-56457794)x1,2026-08-14
+1180551,VCV001180551,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp22.33-q28(chrX:60000-155234966)x1,2026-08-14
+1335803,VCV001335803,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31838092-31893490)x0,2026-08-14
+1339961,VCV001339961,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31757066-32131812)x0,2026-08-14
+1340324,VCV001340324,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31761312-31876380)x0,2026-08-14
+1340479,VCV001340479,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:32088639-32133235)x0,2026-08-14
+1340717,VCV001340717,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31831085-32063055)x0,2026-08-14
+1340850,VCV001340850,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:32769117-32806554)x0,2026-08-14
+1340892,VCV001340892,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31996829-32062423)x0,2026-08-14
+1340911,VCV001340911,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31681369-31923633)x1,2026-08-14
+1341061,VCV001341061,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:32795826-32852263)x0,2026-08-14
+1341093,VCV001341093,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31962948-32117422)x0,2026-08-14
+1341160,VCV001341160,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31941493-32044401)x0,2026-08-14
+1341233,VCV001341233,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-q28(chrX:168546-155233731)x1,2026-08-14
+1526777,VCV001526777,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.3-21.1(chrX:28798276-32131619),2026-08-14
+1526778,VCV001526778,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31658783-31904252),2026-08-14
+1526779,VCV001526779,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31695496-31889320),2026-08-14
+1526780,VCV001526780,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31757066-32131812),2026-08-14
+1526781,VCV001526781,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31760632-31864900),2026-08-14
+1526782,VCV001526782,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31761311-31858935),2026-08-14
+1526783,VCV001526783,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31814056-31970799),2026-08-14
+1526784,VCV001526784,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31881035-31993637),2026-08-14
+1526786,VCV001526786,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32284109-32353231),2026-08-14
+1526790,VCV001526790,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32684174-32719596),2026-08-14
+1703580,VCV001703580,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-q28(chrX:1-155270560),2026-08-14
+1703581,VCV001703581,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-11.22(chrX:168546-52573789),2026-08-14
+1703583,VCV001703583,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.33-11.21(chrX:168546-57841304),2026-08-14
+1707442,VCV001707442,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp22.2-q28(chrX:11522765-155233731)x1,2026-08-14
+1807698,VCV001807698,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32353233-32474885)x1,2026-08-14
+1807712,VCV001807712,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.2(chrX:31458626-31479641)x0,2026-08-14
+1807810,VCV001807810,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp22.11-21.1(chrX:24879855-32902136)x1,2026-08-14
+1808481,VCV001808481,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31563460-31785119)x1,2026-08-14
+1808493,VCV001808493,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32419533-37487291)x1,2026-08-14
+1808603,VCV001808603,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32563085-32787197)x0,2026-08-14
+1808637,VCV001808637,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp22.11-21.2(chrX:24675165-31490279)x1,2026-08-14
+1808647,VCV001808647,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31684916-31875673)x0,2026-08-14
+1808654,VCV001808654,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31844448-31952468)x0,2026-08-14
+1808709,VCV001808709,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31936034-31952468)x0,2026-08-14
+1808736,VCV001808736,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.2(chrX:31301655-31365681)x1,2026-08-14
+1809457,VCV001809457,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32883616-32944507)x0,2026-08-14
+2499160,VCV002499160,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32456356-32490428)x0,2026-08-14
+2506532,VCV002506532,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31950355-32305635),2026-08-14
+2661883,VCV002661883,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31645790-31697703)x1,2026-08-14
+2684397,VCV002684397,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31795364-32015996)x0,2026-08-14
+2684508,VCV002684508,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31844448-31936656)x0,2026-08-14
+2684619,VCV002684619,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31871411-31952468)x0,2026-08-14
+2684730,VCV002684730,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31917771-31976319)x0,2026-08-14
+2684841,VCV002684841,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31959958-31987608)x0,2026-08-14
+2684952,VCV002684952,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32867689-32935343)x0,2026-08-14
+2685690,VCV002685690,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp22.33-11.22(chrX:2696762-53113314)x1,2026-08-14
+2685701,VCV002685701,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp22.11-11.3(chrX:24633854-44236178)x1,2026-08-14
+2685704,VCV002685704,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31894316-31976319)x1,2026-08-14
+2685705,VCV002685705,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31993507-32031819)x1,2026-08-14
+2685706,VCV002685706,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32000397-32025859)x1,2026-08-14
+2685707,VCV002685707,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32311728-32565863)x1,2026-08-14
+2685887,VCV002685887,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31542598-31691102)x0,2026-08-14
+3062471,VCV003062471,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp22.33-11.21(chrX:168546-55653170),2026-08-14
+3062483,VCV003062483,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1-11.4(chrX:33027159-39840641),2026-08-14
+3062511,VCV003062511,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp22.33-11.1(chrX:168546-58364114),2026-08-14
+3062515,VCV003062515,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31720723-31828077),2026-08-14
+3062533,VCV003062533,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31626209-32025858),2026-08-14
+3062542,VCV003062542,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32867688-32934863),2026-08-14
+3062563,VCV003062563,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32008563-32707560),2026-08-14
+3062579,VCV003062579,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31776812-31899686),2026-08-14
+3148857,VCV003148857,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.2-21.1(chrX:31429349-31542339)x1,2026-08-14
+3148869,VCV003148869,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.2-21.1(chrX:31445412-31542339)x0,2026-08-14
+3148949,VCV003148949,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31827872-31962949)x1,2026-08-14
+3239622,VCV003239622,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31838092-31854936)x0,2026-08-14
+3251241,VCV003251241,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31792077-31931430)x0,2026-08-14
+3338461,VCV003338461,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31697440-32053731)x0,2026-08-14
+3338462,VCV003338462,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31893253-32053731)x1,2026-08-14
+3338463,VCV003338463,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:31947661-32053731)x0,2026-08-14
+3338464,VCV003338464,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:32429817-32867988)x1,2026-08-14
+3338465,VCV003338465,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:32456306-32536299)x1,2026-08-14
+3338466,VCV003338466,,,,,no GRCh38 coordinates,excluded_unmapped,no assertion criteria provided,GRCh37/hg19 Xp21.1(chrX:32632368-32867988)x1,2026-08-14
+3391948,VCV003391948,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp22.2-11.23(chrX:15392463-48777470)x1,2026-08-14
+3391949,VCV003391949,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.3-21.1(chrX:26309498-35255723)x1,2026-08-14
+3391950,VCV003391950,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.3-21.1(chrX:29271381-32917917)x0,2026-08-14
+3391951,VCV003391951,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31795364-31844706)x1,2026-08-14
+3391952,VCV003391952,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32451450-32629283)x1,2026-08-14
+3772644,VCV003772644,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32827610-32978683)x0,2026-08-14
+3906128,VCV003906128,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31697492-31931430)x0,2026-08-14
+4086006,VCV004086006,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31697492-31931430)x0,2026-08-14
+4277344,VCV004277344,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32766676-33051418)x0,2026-08-14
+4277346,VCV004277346,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp22.11-21.1(chrX:22421082-32898332)x1,2026-08-14
+4277347,VCV004277347,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31671937-31872842)x1,2026-08-14
+4277348,VCV004277348,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32491564-32544026)x1,2026-08-14
+4277351,VCV004277351,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31776453-32032326)x0,2026-08-14
+4279160,VCV004279160,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31757622-31904852)x0,2026-08-14
+4279384,VCV004279384,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31583419-32031819)x1,2026-08-14
+4279435,VCV004279435,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31560498-31936656)x1,2026-08-14
+4279480,VCV004279480,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31844448-31987608)x1,2026-08-14
+4682095,VCV004682095,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31930831-32109288)x0,2026-08-14
+4683018,VCV004683018,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31695497-31962946)x0,2026-08-14
+4683022,VCV004683022,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31898005-31959887)x0,2026-08-14
+4683029,VCV004683029,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32787270-32883712)x0,2026-08-14
+4823867,VCV004823867,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31893305-32007430)x0,2026-08-14
+4823871,VCV004823871,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31836861-31893490)x0,2026-08-14
+4823872,VCV004823872,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31697492-31747865)x0,2026-08-14
+4823874,VCV004823874,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31676107-31838200)x0,2026-08-14
+4851035,VCV004851035,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp22.33-11.23(chrX:168546-47834686)x1,2026-08-14
+4851099,VCV004851099,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31894950-31976319)x1,2026-08-14
+4851171,VCV004851171,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31729178-31889417)x0,2026-08-14
+4875468,VCV004875468,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32429869-32430030)x0,2026-08-14
+4875475,VCV004875475,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31947713-32059726)x0,2026-08-14
+4875488,VCV004875488,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:32472779-32549431)x0,2026-08-14
+4875489,VCV004875489,,,,,no GRCh38 coordinates,excluded_unmapped,"criteria provided, single submitter",GRCh37/hg19 Xp21.1(chrX:31747748-31899668)x0,2026-08-14
+57087,VCV000057087,10679,156022206,1-79,69.0,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-q28(chrX:10679-156022206)x1,2026-08-14
+57161,VCV000057161,20140,155699618,1-79,68.9,contiguous,frame_rule_inapplicable,"criteria provided, single submitter",GRCh38/hg38 Xp22.33-q28(chrX:20140-155699618)x1,2026-08-14
+57339,VCV000057339,10679,52809182,1-79,23.4,contiguous,frame_rule_inapplicable,"criteria provided, single submitter",GRCh38/hg38 Xp22.33-11.22(chrX:10679-52809182)x1,2026-08-14
+59181,VCV000059181,10679,48344725,1-79,21.4,contiguous,frame_rule_inapplicable,"criteria provided, single submitter",GRCh38/hg38 Xp22.33-11.23(chrX:10679-48344725)x1,2026-08-14
+59186,VCV000059186,26102,57302794,1-79,25.3,contiguous,frame_rule_inapplicable,"criteria provided, single submitter",GRCh38/hg38 Xp22.33-11.21(chrX:26102-57302794)x1,2026-08-14
+59190,VCV000059190,253129,58271563,1-79,25.7,contiguous,frame_rule_inapplicable,"criteria provided, single submitter",GRCh38/hg38 Xp22.33-11.1(chrX:253129-58271563)x1,2026-08-14
+59200,VCV000059200,675360,100368517,1-79,44.1,contiguous,frame_rule_inapplicable,"criteria provided, single submitter",GRCh38/hg38 Xp22.33-q22.1(chrX:675360-100368517)x1,2026-08-14
+59202,VCV000059202,2769041,58055036,1-79,24.5,contiguous,frame_rule_inapplicable,"criteria provided, single submitter",GRCh38/hg38 Xp22.33-11.21(chrX:2769041-58055036)x1,2026-08-14
+59258,VCV000059258,31665506,37921988,1-53,2.8,contiguous,frame_rule_inapplicable,"criteria provided, single submitter",GRCh38/hg38 Xp21.1-11.4(chrX:31665506-37921988)x0,2026-08-14
+144263,VCV000144263,10679,50059388,1-79,22.1,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-11.23(chrX:10679-50059388)x1,2026-08-14
+144310,VCV000144310,10701,155978689,1-79,69.0,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-q28(chrX:10701-155978689)x1,2026-08-14
+144335,VCV000144335,10701,52857805,1-79,23.4,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-11.22(chrX:10701-52857805)x1,2026-08-14
+144465,VCV000144465,10701,156003242,1-79,69.0,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-q28(chrX:10701-156003242)x1,2026-08-14
+144544,VCV000144544,10701,58055053,1-79,25.7,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-11.21(chrX:10701-58055053)x1,2026-08-14
+145166,VCV000145166,10701,62712219,1-79,27.7,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-q11.1(chrX:10701-62712219)x1,2026-08-14
+145973,VCV000145973,233335,37292980,1-79,16.4,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-21.1(chrX:233335-37292980)x1,2026-08-14
+145979,VCV000145979,8176030,53962833,1-79,20.3,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.31-11.22(chrX:8176030-53962833)x1,2026-08-14
+145995,VCV000145995,20297,156026127,1-79,69.0,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-q28(chrX:20297-156026127)x1,2026-08-14
+146239,VCV000146239,10679,36186635,1-79,16.0,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-21.1(chrX:10679-36186635)x1,2026-08-14
+146764,VCV000146764,10001,156030895,1-79,69.0,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-q28(chrX:10001-156030895)x1,2026-08-14
+146857,VCV000146857,10701,128393708,1-79,56.8,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-q25(chrX:10701-128393708),2026-08-14
+146861,VCV000146861,10701,156003229,1-79,69.0,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-q28(chrX:10701-156003229)x1,2026-08-14
+147257,VCV000147257,40904,155998166,1-79,69.0,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-q28(chrX:40904-155998166)x1,2026-08-14
+147348,VCV000147348,30093911,34060667,1-79,1.8,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp21.2-21.1(chrX:30093911-34060667)x0,2026-08-14
+148018,VCV000148018,10679,52213731,1-79,23.1,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-11.22(chrX:10679-52213731)x1,2026-08-14
+148082,VCV000148082,10679,49157514,1-79,21.7,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-11.23(chrX:10679-49157514)x1,2026-08-14
+148339,VCV000148339,10701,49071220,1-79,21.7,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-11.23(chrX:10701-49071220)x1,2026-08-14
+148356,VCV000148356,10701,52033734,1-79,23.0,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-11.22(chrX:10701-52033734)x1,2026-08-14
+148478,VCV000148478,10701,58055036,1-79,25.7,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-11.21(chrX:10701-58055036)x1,2026-08-14
+148821,VCV000148821,10701,106113403,1-79,46.9,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-q22.3(chrX:10701-106113403)x1,2026-08-14
+148957,VCV000148957,10701,37723318,1-79,16.7,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-21.1(chrX:10701-37723318)x1,2026-08-14
+149705,VCV000149705,13020141,143473520,1-79,57.7,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.2-q27.3(chrX:13020141-143473520)x1,2026-08-14
+150422,VCV000150422,1085618,155699644,1-79,68.4,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-q28(chrX:1085618-155699644)x1,2026-08-14
+150498,VCV000150498,10701,58517661,1-79,25.9,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-11.1(chrX:10701-58517661)x1,2026-08-14
+150510,VCV000150510,10701,88318651,1-79,39.1,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-q21.31(chrX:10701-88318651)x1,2026-08-14
+152052,VCV000152052,10701,53750424,1-79,23.8,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-11.22(chrX:10701-53750424)x1,2026-08-14
+152158,VCV000152158,251880,156004066,1-79,68.9,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-q28(chrX:251880-156004066)x1,2026-08-14
+152267,VCV000152267,31744885,32562211,17-51,0.4,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31744885-32562211)x0,2026-08-14
+153302,VCV000153302,251879,50289363,1-79,22.1,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-11.22(chrX:251879-50289363)x1,2026-08-14
+153753,VCV000153753,251880,51643625,1-79,22.7,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-11.22(chrX:251880-51643625)x1,2026-08-14
+154249,VCV000154249,251880,66445845,1-79,29.3,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-q12(chrX:251880-66445845)x1,2026-08-14
+155063,VCV000155063,251879,56428859,1-79,24.9,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-11.21(chrX:251879-56428859)x1,2026-08-14
+155281,VCV000155281,10701,53131191,1-79,23.5,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-11.22(chrX:10701-53131191)x1,2026-08-14
+155374,VCV000155374,251879,156004066,1-79,68.9,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-q28(chrX:251879-156004066)x1,2026-08-14
+155429,VCV000155429,251879,35885004,1-79,15.8,contiguous,frame_rule_inapplicable,no assertion criteria provided,GRCh38/hg38 Xp22.33-21.1(chrX:251879-35885004)x1,2026-08-14
+160890,VCV000160890,10679,156022206,1-79,69.0,contiguous,frame_rule_inapplicable,"criteria provided, single submitter",GRCh38/hg38 Xp22.33-q28(chrX:10679-156022206)x1,2026-08-14
+160983,VCV000160983,10679,156013167,1-79,69.0,contiguous,frame_rule_inapplicable,"criteria provided, single submitter",GRCh38/hg38 Xp22.33-q28(chrX:10679-156013167)x1,2026-08-14
+161088,VCV000161088,26102,155996431,1-79,69.0,contiguous,frame_rule_inapplicable,"criteria provided, single submitter",GRCh38/hg38 Xp22.33-q28(chrX:26102-155996431)x1,2026-08-14
+161089,VCV000161089,14245,155999293,1-79,69.0,contiguous,frame_rule_inapplicable,"criteria provided, single submitter",GRCh38/hg38 Xp22.33-q28(chrX:14245-155999293)x1,2026-08-14
+2579257,VCV002579257,32216792,33041819,2-44,0.4,contiguous,frame_rule_inapplicable,"criteria provided, single submitter",GRCh38/hg38 Xp21.1(chrX:32216792-33041819)x0,2026-08-14
+4796111,VCV004796111,31682282,34203250,1-52,1.1,contiguous,frame_rule_inapplicable,"criteria provided, single submitter",GRCh38/hg38 Xp21.1(chrX:31682282-34203250)x0,2026-08-14
+4852094,VCV004852094,31623554,45762069,1-55,6.3,contiguous,frame_rule_inapplicable,"criteria provided, single submitter",GRCh38/hg38 Xp21.1-11.3(chrX:31623554-45762069)x1,2026-08-14
+59256,VCV000059256,31632068,31954142,46-54,0.1,contiguous,in_frame_by_arithmetic,"criteria provided, single submitter",GRCh38/hg38 Xp21.1(chrX:31632068-31954142)x0,2026-08-14
+59260,VCV000059260,31745624,31876916,48-51,0.1,contiguous,in_frame_by_arithmetic,"criteria provided, single submitter",GRCh38/hg38 Xp21.1(chrX:31745624-31876916)x1,2026-08-14
+59263,VCV000059263,32432957,32823439,5-29,0.2,contiguous,in_frame_by_arithmetic,"criteria provided, single submitter",GRCh38/hg38 Xp21.1(chrX:32432957-32823439)x1,2026-08-14
+144366,VCV000144366,31431098,31525874,56-60,0.0,contiguous,in_frame_by_arithmetic,no assertion criteria provided,GRCh38/hg38 Xp21.2-21.1(chrX:31431098-31525874)x0,2026-08-14
+145146,VCV000145146,31540244,32059446,45-55,0.2,contiguous,in_frame_by_arithmetic,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31540244-32059446)x0,2026-08-14
+145357,VCV000145357,31744863,31846787,49-51,0.0,contiguous,in_frame_by_arithmetic,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31744863-31846787)x0,2026-08-14
+145359,VCV000145359,31744863,31846787,49-51,0.0,contiguous,in_frame_by_arithmetic,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31744863-31846787)x1,2026-08-14
+146011,VCV000146011,32203741,32353533,38-44,0.1,contiguous,in_frame_by_arithmetic,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:32203741-32353533)x1,2026-08-14
+147812,VCV000147812,31724913,31806626,51-52,0.0,contiguous,in_frame_by_arithmetic,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31724913-31806626)x0,2026-08-14
+148205,VCV000148205,31744885,31846776,49-51,0.0,contiguous,in_frame_by_arithmetic,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31744885-31846776)x1,2026-08-14
+148275,VCV000148275,31898812,32022323,45-47,0.1,contiguous,in_frame_by_arithmetic,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31898812-32022323)x0,2026-08-14
+148345,VCV000148345,31767255,31870767,49-51,0.0,contiguous,in_frame_by_arithmetic,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31767255-31870767)x1,2026-08-14
+148358,VCV000148358,31613037,31846776,49-55,0.1,contiguous,in_frame_by_arithmetic,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31613037-31846776)x1,2026-08-14
+148554,VCV000148554,31870708,31898871,48-48,0.0,contiguous,in_frame_by_arithmetic,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31870708-31898871)x1,2026-08-14
+149580,VCV000149580,31870708,32353592,38-48,0.2,contiguous,in_frame_by_arithmetic,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31870708-32353592)x0,2026-08-14
+153850,VCV000153850,31826330,31870887,49-49,0.0,contiguous,in_frame_by_arithmetic,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31826330-31870887)x1,2026-08-14
+4755373,VCV004755373,31603552,31860687,49-55,0.1,contiguous,in_frame_by_arithmetic,"criteria provided, single submitter",GRCh38/hg38 Xp21.1(chrX:31603552-31860687)x0,2026-08-14
+4796217,VCV004796217,32694240,32873603,3-9,0.1,contiguous,in_frame_by_arithmetic,"criteria provided, single submitter",GRCh38/hg38 Xp21.1(chrX:32694240-32873603)x0,2026-08-14
+4796305,VCV004796305,31871083,32079714,45-48,0.1,contiguous,in_frame_by_arithmetic,"criteria provided, single submitter",GRCh38/hg38 Xp21.1(chrX:31871083-32079714)x1,2026-08-14
+4846734,VCV004846734,32505641,32996904,3-18,0.2,contiguous,in_frame_by_arithmetic,"criteria provided, single submitter",GRCh38/hg38 Xp21.1(chrX:32505641-32996904)x1,2026-08-14
+145975,VCV000145975,32631403,32907656,3-11,0.1,contiguous,intersects_excluded_domain,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:32631403-32907656)x1,2026-08-14
+145125,VCV000145125,32557406,32754551,8-16,0.1,contiguous,no_adjacent_skip,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:32557406-32754551)x0,2026-08-14
+152962,VCV000152962,31645986,31773985,51-54,0.1,contiguous,no_adjacent_skip,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31645986-31773985)x1,2026-08-14
+2579217,VCV002579217,32536377,32771300,8-17,0.1,contiguous,no_adjacent_skip,"criteria provided, single submitter",GRCh38/hg38 Xp21.1(chrX:32536377-32771300)x0,2026-08-14
+145344,VCV000145344,31856886,32482971,22-48,0.3,contiguous,skip_amenable,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31856886-32482971)x1,2026-08-14
+151961,VCV000151961,32267823,32372572,35-43,0.0,contiguous,skip_amenable,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:32267823-32372572)x0,2026-08-14
+152751,VCV000152751,31640772,31665565,54-54,0.0,contiguous,skip_amenable,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31640772-31665565)x0,2026-08-14
+153319,VCV000153319,31695292,31840818,49-52,0.1,contiguous,skip_amenable,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:31695292-31840818)x0,2026-08-14
+154764,VCV000154764,32275729,32353585,38-43,0.0,contiguous,skip_amenable,no assertion criteria provided,GRCh38/hg38 Xp21.1(chrX:32275729-32353585)x1,2026-08-14
+2579215,VCV002579215,31782226,32088001,45-50,0.1,contiguous,skip_amenable,"criteria provided, single submitter",GRCh38/hg38 Xp21.1(chrX:31782226-32088001)x0,2026-08-14
+2579216,VCV002579216,31601428,31727780,53-55,0.1,contiguous,skip_amenable,"criteria provided, single submitter",GRCh38/hg38 Xp21.1(chrX:31601428-31727780)x0,2026-08-14
+2579259,VCV002579259,31929309,31932391,46-47,0.0,contiguous,skip_amenable,"criteria provided, single submitter",GRCh38/hg38 Xp21.1(chrX:31929309-31932391)x1,2026-08-14
+4690266,VCV004690266,31802311,32056914,45-50,0.1,contiguous,skip_amenable,"criteria provided, single submitter",GRCh38/hg38 Xp21.1(chrX:31802311-32056914)x1,2026-08-14

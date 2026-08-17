@@ -1,0 +1,11 @@
+# Frozen evidence and inputs are checksummed byte-for-byte. Git must not
+# translate their line endings on checkout, or the recorded SHA-256 values stop
+# matching the working tree on platforms with different newline conventions.
+v0.1.0-clinvar-archive/** -text
+inputs/ENST00000357033_GRCh38.json -text
+inputs/SHA256SUMS -text
+
+# Generated CSVs are written with explicit LF terminators; keep them that way.
+*.csv text eol=lf
+*.py text eol=lf
+*.md text eol=lf

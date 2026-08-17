@@ -1,0 +1,80 @@
+exon,domain,M0_count,M0_competition_rank,M0_dense_rank,M1_count,M1_competition_rank,M1_dense_rank,M2_count,M2_competition_rank,M2_dense_rank
+1,ABD1 (actin-binding),869,1,1,51,4,3,0,,
+2,ABD1 (actin-binding),740,4,4,13,32,17,0,,
+3,ABD1 (actin-binding),0,,,0,,,0,,
+4,ABD1 (actin-binding),0,,,0,,,0,,
+5,ABD1 (actin-binding),0,,,0,,,0,,
+6,ABD1 (actin-binding),692,6,6,47,11,6,0,,
+7,ABD1 (actin-binding),646,8,8,15,26,15,0,,
+8,ABD1 (actin-binding);Central rod (R1-R24 + hinges),637,9,9,16,24,14,0,,
+9,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+10,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+11,Central rod (R1-R24 + hinges),607,11,11,45,14,7,39,4,3
+12,Central rod (R1-R24 + hinges),670,7,7,21,21,12,9,17,8
+13,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+14,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+15,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+16,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+17,Central rod (R1-R24 + hinges),520,19,18,41,15,8,35,7,4
+18,Central rod (R1-R24 + hinges),617,10,10,25,18,10,13,14,7
+19,Central rod (R1-R24 + hinges),607,11,11,40,16,9,33,10,5
+20,Central rod (R1-R24 + hinges),477,21,20,24,19,11,14,12,6
+21,Central rod (R1-R24 + hinges),563,16,15,40,16,9,33,10,5
+22,Central rod (R1-R24 + hinges),473,22,21,24,19,11,14,12,6
+23,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+24,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+25,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+26,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+27,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+28,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+29,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+30,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+31,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+32,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+33,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+34,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+35,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+36,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+37,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+38,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+39,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+40,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+41,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+42,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+43,Central rod (R1-R24 + hinges),347,37,35,19,22,13,13,14,7
+44,Central rod (R1-R24 + hinges),388,31,29,47,11,6,35,7,4
+45,Central rod (R1-R24 + hinges),330,39,37,19,22,13,13,14,7
+46,Central rod (R1-R24 + hinges),409,28,26,47,11,6,35,7,4
+47,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+48,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+49,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+50,Central rod (R1-R24 + hinges),385,32,30,15,26,15,8,18,9
+51,Central rod (R1-R24 + hinges),334,38,36,49,7,5,39,4,3
+52,Central rod (R1-R24 + hinges),374,33,31,15,26,15,8,18,9
+53,Central rod (R1-R24 + hinges),363,34,32,49,7,5,39,4,3
+54,Central rod (R1-R24 + hinges),361,35,33,14,30,16,8,18,9
+55,Central rod (R1-R24 + hinges),401,29,27,52,2,2,40,2,2
+56,Central rod (R1-R24 + hinges),357,36,34,14,30,16,8,18,9
+57,Central rod (R1-R24 + hinges),435,24,23,52,2,2,40,2,2
+58,Central rod (R1-R24 + hinges),433,25,24,13,32,17,6,22,10
+59,Central rod (R1-R24 + hinges),392,30,28,51,4,3,41,1,1
+60,Central rod (R1-R24 + hinges),0,,,0,,,0,,
+61,Central rod (R1-R24 + hinges),431,27,25,12,37,18,5,24,11
+62,inter-domain,433,25,24,12,37,18,6,22,10
+63,Cysteine-rich,436,23,22,15,26,15,0,,
+64,Cysteine-rich,0,,,0,,,0,,
+65,Cysteine-rich,481,20,19,11,39,19,0,,
+66,Cysteine-rich,521,18,17,16,24,14,0,,
+67,Cysteine-rich,562,17,16,49,7,5,0,,
+68,Cysteine-rich,569,15,14,13,32,17,0,,
+69,C-terminal;Cysteine-rich,580,14,13,53,1,1,0,,
+70,C-terminal,584,13,12,13,32,17,3,25,12
+71,C-terminal,0,,,0,,,0,,
+72,C-terminal,0,,,0,,,0,,
+73,C-terminal,0,,,0,,,0,,
+74,C-terminal,0,,,0,,,0,,
+75,C-terminal,821,3,3,49,7,5,1,28,14
+76,C-terminal,832,2,2,13,32,17,2,26,13
+77,C-terminal,0,,,0,,,0,,
+78,C-terminal,737,5,5,50,6,4,2,26,13
+79,C-terminal,0,,,0,,,0,,

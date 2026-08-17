@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "From modulo-3 arithmetic to therapeutic targetability in DMD exon skipping"
+message: "If you use this software or its findings, please cite it."
+type: software
+authors:
+  - given-names: "Your"
+    family-names: "Name"
+    affiliation: "Independent researcher"
+abstract: >
+  An ablation of rule-based models for predicting therapeutic exon-skipping
+  targets in DMD. Successive biologically motivated constraints -- local splice
+  topology, essential-domain preservation -- are added to naive modulo-3
+  reading-frame arithmetic, and the rank of clinically developed target exons is
+  tracked at each stage. Includes a negative result on using ClinVar record
+  counts as a proxy for patient frequency.
+keywords:
+  - Duchenne muscular dystrophy
+  - exon skipping
+  - antisense oligonucleotide
+  - reading frame
+  - reproducible research
+license: MIT
+repository-code: "https://github.com/crisprking/dmd-exon-skip-ablation"

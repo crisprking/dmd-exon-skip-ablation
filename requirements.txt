@@ -1,0 +1,4 @@
+# Only one third-party dependency; everything else is the standard library.
+matplotlib>=3.11
+# Optional, for `python -m pytest test_models.py`:
+#   pytest>=7

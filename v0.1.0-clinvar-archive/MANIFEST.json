@@ -1,0 +1,23 @@
+{
+ "archived_for_release": "v0.1.0",
+ "archived_on": "2026-08-14",
+ "clinvar_retrieval_dates": [
+  "2026-08-14"
+ ],
+ "query": "DMD[gene] AND \"copy number loss\"[Type of variation]",
+ "source": "NCBI E-utilities esearch + esummary, db=clinvar",
+ "records_returned": 280,
+ "records_mapped_to_contiguous_intervals": 85,
+ "strata": {
+  "excluded_noncoding": 4,
+  "excluded_unmapped": 191,
+  "frame_rule_inapplicable": 52,
+  "in_frame_by_arithmetic": 20,
+  "intersects_excluded_domain": 1,
+  "no_adjacent_skip": 3,
+  "skip_amenable": 9
+ },
+ "genotypes": 34,
+ "why_frozen": "ClinVar is a living archive. Re-running run_all.py --clinvar queries the current corpus and will not necessarily reproduce these counts. These two files are the exact evidence behind the ClinVar numbers in the v0.1.0 write-up.",
+ "line_endings": "LF (enforced by csv lineterminator and .gitattributes -text)"
+}
