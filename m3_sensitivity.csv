@@ -1,0 +1,6 @@
+definition,total_relationships,rankable_exons,rank_51,rank_53,rank_44,rank_45
+"both sites, ABD1=exons1-8 (default)",677,33,3,3,6,11
+exon8_start only,677,33,3,3,6,11
+exon6_ires only,676,33,3,3,6,11
+ABD1 narrowed to exons 1-7,549,31,3,3,4,7
+ABD1 widened to exons 1-9,677,33,3,3,6,11

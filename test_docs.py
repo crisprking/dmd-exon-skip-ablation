@@ -24,7 +24,11 @@ import run_all as R
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 NAMES = ('README.md', 'RESEARCH_PLAN.md', 'RELEASE_READINESS.md',
-         'SUBSTACK_ARTICLE.md', 'X_POST.md')
+         'SUBSTACK_ARTICLE.md', 'X_POST.md',
+         # v0.2.0 additions. EXON2_IRES_FOLLOWUP.md shipped in v0.2.0 without
+         # being listed here, so 41 documentation tests never read it -- exactly
+         # the drift this suite exists to prevent.
+         'EXON2_IRES_FOLLOWUP.md', 'SUBSTACK_ARTICLE_2.md', 'X_THREAD_2.md')
 DOCS = {n: open(os.path.join(HERE, n)).read()
         for n in NAMES if os.path.exists(os.path.join(HERE, n))}
 
@@ -34,6 +38,30 @@ M0, M1, M2, INTERVALS = R.all_models(L)
 R0, N0, _ = A.competition_rank(M0)
 R1, N1, _ = A.competition_rank(M1)
 R2, N2, _ = A.competition_rank(M2)
+
+# M3 (v0.2.0). Computed here so the public writing's M3 ranks and totals are
+# verified rather than merely present: without this the "of 33" denominator was
+# unknown to the rank test and every M3 figure passed unchecked.
+import collections as _collections
+import itertools as _itertools
+import alt_initiation as _AI
+
+_M3 = _collections.Counter()
+_EX = sorted(L)
+for _a, _b in _itertools.combinations_with_replacement(_EX, 2):
+    _blk = [_n for _n in _EX if _a <= _n <= _b]
+    if sum(L[_n] for _n in _blk) % 3 == 0:
+        continue
+    for _sk in (_a - 1, _b + 1):
+        if _sk not in L or _sk in _blk:
+            continue
+        if (sum(L[_n] for _n in _blk) + L[_sk]) % 3 != 0:
+            continue
+        _touched = (set(_blk) | {_sk}) & set(ESSENTIAL)
+        if not _touched or _AI.m3_rescues(L, _blk, _sk, ESSENTIAL)[0]:
+            _M3[_sk] += 1
+M3 = _M3
+R3, N3, _ = A.competition_rank(M3)
 FOCUS = (44, 45, 51, 53)
 
 # Documents that quote per-exon ranks. RELEASE_READINESS.md is a process
@@ -56,7 +84,8 @@ def test_rank_table_cells_match_pipeline():
             exon = int(row[0])
             if exon not in FOCUS:
                 continue
-            valid = {(R0[exon], N0), (R1[exon], N1), (R2[exon], N2)}
+            valid = {(R0[exon], N0), (R1[exon], N1), (R2[exon], N2),
+                     (R3[exon], N3)}
             for cell in row[1].split('|'):
                 m = re.fullmatch(r'\s*\*{0,2}(\d+) / (\d+)\*{0,2}\s*', cell)
                 if not m:
@@ -602,30 +631,53 @@ def test_offline_scope_is_stated_precisely():
 # repository: they reach the most readers and they are pure prose, so nothing
 # else checks them. These tests treat them as first-class artifacts.
 
-PUBLIC = ('SUBSTACK_ARTICLE.md', 'X_POST.md')
+PUBLIC = ('SUBSTACK_ARTICLE.md', 'X_POST.md',
+          # v0.2.0 public writing. Adding files to NAMES alone does NOT
+          # subject them to these checks -- the totals and rank tests
+          # iterate PUBLIC, so a document listed only in NAMES is read
+          # but never verified.
+          'SUBSTACK_ARTICLE_2.md', 'X_THREAD_2.md', 'EXON2_IRES_FOLLOWUP.md')
 
 
 def test_public_writing_ranks_match_pipeline():
-    """Every rank pair in the article or short post must be computed, not recalled."""
+    """Every rank pair in the public writing must be computed, not recalled.
+
+    Collects ALL violations before asserting. An earlier version asserted inside
+    the per-exon loop, so the first bad exon aborted the function and masked the
+    rest: exon 44 failed and exons 51, 53 and 45 -- wrong in the same document,
+    by the same dense-vs-competition mistake -- were never reached. A reviewer
+    caught that the reported fix therefore covered only part of the damage.
+    """
+    problems = []
     for name in PUBLIC:
         text = DOCS.get(name, '')
         if not text:
             continue
         for exon in FOCUS:
-            valid = {(R0[exon], N0), (R1[exon], N1), (R2[exon], N2)}
+            valid = {(R0[exon], N0), (R1[exon], N1), (R2[exon], N2),
+                     (R3[exon], N3)}
             for row in re.findall(rf'^\|\s*{exon}\s*\|([^\n]*)$', text, re.M):
                 for cell in row.split('|'):
-                    m = re.fullmatch(r'\s*\*{0,2}(\d+) / (\d+)\*{0,2}\s*', cell)
-                    if m and int(m.group(2)) in (N0, N1, N2):
-                        assert (int(m.group(1)), int(m.group(2))) in valid, (
-                            f'{name}: exon {exon} cell "{cell.strip()}" '
-                            f'contradicts {sorted(valid)}')
-            # prose of the form "38th" / "moves to 7th"
-            for stated in re.findall(rf'exon {exon}[^.]{{0,80}}?(\d+)(?:st|nd|rd|th)', text):
-                assert int(stated) in {R0[exon], R1[exon], R2[exon], exon}, (
-                    f'{name}: ordinal {stated} near exon {exon} matches no '
-                    f'computed rank {sorted({R0[exon], R1[exon], R2[exon]})}')
-
+                    # Two table conventions in use: "3 / 33" (article 1) and
+                    # "3rd of 33" (article 2). Only the first was matched, so
+                    # every rank in the v0.2.0 table went unverified.
+                    m = re.fullmatch(
+                        r'\s*\*{0,2}(\d+)(?:st|nd|rd|th)?\s*(?:/|of)\s*(\d+)\*{0,2}\s*',
+                        cell)
+                    if m and int(m.group(2)) in (N0, N1, N2, N3):
+                        if (int(m.group(1)), int(m.group(2))) not in valid:
+                            problems.append(
+                                f'{name}: exon {exon} cell "{cell.strip()}" '
+                                f'contradicts {sorted(valid)}')
+            for stated in re.findall(
+                    rf'exon\s*{exon}[^.\n]{{0,60}}?(\d+)(?:st|nd|rd|th)\b', text):
+                if int(stated) not in {r for r, _ in valid}:
+                    problems.append(
+                        f'{name}: exon {exon} prose rank "{stated}" is not one of '
+                        f'{sorted({r for r, _ in valid})}')
+    assert not problems, (
+        f'{len(problems)} rank claim(s) contradict the pipeline:\n  '
+        + '\n  '.join(problems))
 
 def test_public_writing_totals_match_pipeline():
     for name in PUBLIC:
@@ -633,23 +685,47 @@ def test_public_writing_totals_match_pipeline():
         if not text:
             continue
         share = (sum(M0.values()) - sum(M1.values())) / sum(M0.values()) * 100
+        # Genotype-specific arithmetic is legitimate prose and is not a model
+        # total: del3-7 (556 bp) with its two frame-restoring skips (618, 738)
+        # appears throughout the v0.2.0 writing. Computed here, never hardcoded,
+        # so a transcript change invalidates the text rather than the test.
+        del37 = sum(L[n] for n in range(3, 8))
         totals = {'out-of-frame deletions': len(INTERVALS),
                   'M0 relationships': sum(M0.values()),
                   'M1 relationships': sum(M1.values()),
                   'M2 relationships': sum(M2.values()),
                   'M2 removed from M1': sum(M1.values()) - sum(M2.values()),
-                  'CDS length': sum(L.values())}
+                  'M3 relationships': sum(M3.values()),
+                  'M3 recovered from M2': sum(M3.values()) - sum(M2.values()),
+                  'CDS length': sum(L.values()),
+                  'del3-7 deletion': del37,
+                  'del3-7 plus exon 2': del37 + L[2],
+                  'del3-7 plus exon 8': del37 + L[8]}
+        # Individual coding-exon lengths are also legitimate in prose ("exon 8
+        # (182 bp)"). Admit every real one, so a wrong length still fails.
+        totals.update({f'exon {n} length': L[n] for n in L})
         # A document need not cite every total, but any number it presents as one
         # of these must be right. Catch near-misses: a comma-grouped 4-5 digit
         # number adjacent to "relationships", "deletions" or "bp".
         for label, value in totals.items():
+            # Trailing context alone missed "rise from 542 to 677." -- the
+            # second number has no unit after it. Also admit a number that
+            # FOLLOWS a total-bearing phrase, which is how prose states a
+            # transition.
             pattern = (r'([\d,]{3,7})\s*(?:rescue relationships|relationships|'
-                       r'out-of-frame|deletions|bp\b)')
-            for found in re.findall(pattern, text):
-                as_int = int(found.replace(',', ''))
-                assert as_int in totals.values(), (
-                    f'{name}: "{found}" is presented as a total but matches none '
-                    f'of the computed values {sorted(totals.values())}')
+                       r'out-of-frame|deletions|bp\b)'
+                       r'|(?:relationships|viable|totals?)[^.\n]{0,24}?'
+                       r'from\s([\d,]{3,7})\sto\s([\d,]{3,7})')
+            for groups in re.findall(pattern, text):
+                # "from 542 to 677" populates TWO groups; checking only the
+                # first found value let a corrupted left-hand number through.
+                for found in (groups if isinstance(groups, tuple) else (groups,)):
+                    if not found:
+                        continue
+                    as_int = int(found.replace(',', ''))
+                    assert as_int in totals.values(), (
+                        f'{name}: "{found}" is presented as a total but matches '
+                        f'none of the computed values {sorted(totals.values())}')
         if re.search(r'\d+\.\d%\s*(?:were|of)?\s*(?:impossible|non-local)', text, re.I):
             assert f'{share:.1f}%' in text, (
                 f'{name} states an impossibility share that is not {share:.1f}%')
@@ -745,9 +821,18 @@ def test_clinvar_public_language_says_records_not_submissions_or_patients():
         assert not re.search(r'ClinVar counts submissions', text, re.I), (
             f'{name}: "ClinVar counts submissions" is imprecise -- ClinVar '
             f'aggregates records across submissions')
+        # The disclaimer is required only where a record COUNT is presented.
+        # A document that merely notes ClinVar cannot answer a frequency
+        # question (EXON2_IRES_FOLLOWUP.md) has nothing to mislead about, and
+        # demanding boilerplate there would train the suite to be ignored.
+        if not re.search(r'\d[\d,]*\s*(?:ClinVar\s+)?(?:variant\s+)?records?\b'
+                         r'|ClinVar[^.]{0,80}?\b\d{2,}\b', text, re.I):
+            continue
         assert re.search(r'record counts are not patient counts|'
-                         r'variant-classification archive', text, re.I), (
-            f'{name} does not state what ClinVar record counts are not')
+                         r'variant-classification archive|'
+                         r"classifies variants; it doesn't count patients", text, re.I), (
+            f'{name} presents ClinVar record counts without stating what they '
+            f'are not')
 
 
 def test_code_does_not_attribute_benchmark_to_fda():

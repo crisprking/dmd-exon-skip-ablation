@@ -1,0 +1,47 @@
+{
+ "correction_required": {
+  "what_i_told_him": "The published mechanism is an IRES in exon 5, not a restart at exon 8.",
+  "why_that_is_wrong": "del3-7 deletes exons 3,4,5,6,7 - including exon 5. An exon 5 IRES cannot operate on a transcript from which exon 5 has been deleted. Wein 2014 concerns mutations that RETAIN exons 5-6 (exon 2 duplication, exon 1/2 point mutations), explicitly NOT del3-7.",
+  "what_is_actually_published_for_del3_7": "Winnard et al. 1995 studied del3-7 patients directly: antibodies to the amino-terminus and the 5' end of exon 8 detected no dystrophin, but an antibody to the 3' end of exon 8 did. They concluded the most likely mechanism is initiation at a new start codon in exon 8.",
+  "verdict": "The commenter's statement of an exon 8 restart was correct for his son's genotype. My correction was wrong."
+ },
+ "sources": [
+  {
+   "pmid": "7825572",
+   "year": 1995,
+   "journal": "Am J Hum Genet",
+   "vol": "56:158-66",
+   "claim": "del3-7 patients: dystrophin detected only with antibody to 3' end of exon 8; mechanism proposed as initiation at a new start codon in exon 8.",
+   "genotype": "del3-7",
+   "relevance": "PRIMARY - directly about his son's genotype"
+  },
+  {
+   "pmid": "25108525",
+   "year": 2014,
+   "journal": "Nat Med",
+   "doi": "10.1038/nm.3628",
+   "claim": "IRES within exon 5, glucocorticoid-inducible; alternate translation initiation begins in exon 6 producing functional N-truncated dystrophin missing half of ABD1. Applies to 5' mutations that retain exons 5-6; exon 2 duplication ablates IRES activity whereas exon 2 deletion does not.",
+   "genotype": "exon 2 duplication, exon 1-2 truncating mutations",
+   "relevance": "different mechanism, different genotypes"
+  },
+  {
+   "pmid": "29907980",
+   "year": 2018,
+   "journal": "Hum Mutat",
+   "vol": "39:1193-1202",
+   "claim": "Duchenne Registry N=765: exon 8-skip-amenable males (N=18) showed prolonged ambulation; del3-7 showed prolonged ambulation relative to all other exon 8 skippable mutations; cultured myotubes from del3-7 patients showed higher endogenous exon skipping than other mutations.",
+   "genotype": "del3-7 among others",
+   "relevance": "PRIMARY - phenotype + endogenous skipping evidence"
+  },
+  {
+   "pmid": "27009627",
+   "year": 2016,
+   "journal": "J Hum Genet",
+   "vol": "61:663-7",
+   "claim": "del3-9 patient asymptomatic into late twenties apart from mild cardiac change; proposed 5' (exons 3-7) hot spot as a target region for multiexon skipping therapy.",
+   "genotype": "del3-9",
+   "relevance": "adjacent genotype, supports 5' hotspot tolerance"
+  }
+ ],
+ "modelling_consequence": "Two distinct rescue routes exist in the 5' region and they apply to different genotypes: (a) exon 5 IRES / exon 6 initiation, requires exons 5-6 RETAINED; (b) an exon 8 start codon, relevant when the deletion removes exons 3-7 and retains exon 8. An M3 layer must therefore test which downstream initiation sites survive the deletion, not assume a single fixed site."
+}

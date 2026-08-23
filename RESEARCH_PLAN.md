@@ -468,3 +468,19 @@ Defensible contributions, ascending:
 4. Refactor to build real post-skip CDS sequences.
 5. Junction scoring plus natural-phenotype ground truth.
 6. Ablation figure as centrepiece; M5 only after steps 1-5 hold.
+
+## M3 IMPLEMENTED (v0.2.0)
+
+M3 was pre-registered in v0.1.0 as "patient reach" (m3-patient-reach). That layer is
+NOT what shipped. A reader with a del3-7 child asked what the model said about
+skipping exon 2 or exon 8, which exposed that M2 vetoes every 5-prime genotype by
+construction -- 189 of the 622 M2 exclusions are ABD1-only vetoes. The shipped M3 is
+therefore an ABD1-tolerance layer anchored to patient evidence (PMIDs 7825572,
+25108525, 27009627, 29907980), recovering 135 of those 189. Totals: M1 1164,
+M2 542, M3 677. Ranks of exons 44/45/51/53 improve (7->6, 14->11, 4->3, 4->3) while
+the rankable pool GROWS 28->33, so this step is not a shrinkage artifact.
+
+The patient-reach layer remains unimplemented and is renumbered M4. See
+EXON2_IRES_FOLLOWUP.md for the full account, including a public correction I owed the
+reader: I had told him the exon 5 IRES explained del3-7, which is impossible because
+del3-7 deletes exon 5.

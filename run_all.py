@@ -248,7 +248,59 @@ if __name__ == '__main__':
 
     import figures
     figures.trajectory(L, m0, m1, m2, 'dmd_rank_trajectory.png', sensitivity_rows=rows)
-    print('\nwrote model2_ranks.csv, m2_sensitivity.csv, dmd_rank_trajectory.png')
+
+    # M3 (v0.2.1). These two figures were shipped as static PNGs in v0.2.0, so a
+    # model change could not invalidate them. Regenerated here instead.
+    import alt_initiation as AI
+    import itertools
+    ess = essential_set(L)
+    m3 = collections.Counter()
+    nterm_excluded = nterm_recovered = 0
+    exons = sorted(L)
+    for a, b in itertools.combinations_with_replacement(exons, 2):
+        blk = [n for n in exons if a <= n <= b]
+        if sum(L[n] for n in blk) % 3 == 0:
+            continue
+        for skip in (a - 1, b + 1):
+            if skip not in L or skip in blk:
+                continue
+            if (sum(L[n] for n in blk) + L[skip]) % 3 != 0:
+                continue
+            touched = (set(blk) | {skip}) & set(ess)
+            if not touched:
+                m3[skip] += 1
+                continue
+            if all(n <= AI.ABD1_MAX_EXON for n in touched):
+                nterm_excluded += 1
+                if AI.m3_rescues(L, blk, skip, ess)[0]:
+                    nterm_recovered += 1
+                    m3[skip] += 1
+    r3, n3, _ = A.competition_rank(m3)
+    print('\nM3 (ABD1 tolerance): '
+          f'{sum(m3.values())} relationships, {n3} rankable exons')
+    print('  ' + '  '.join(f'{e}->{r3[e]}' for e in (51, 53, 44, 45)))
+    with open(os.path.join(HERE, 'model3_ranks.csv'), 'w', newline='') as fh:
+        # csv's default dialect terminates rows with CRLF, which .gitattributes
+        # forbids for checksummed paths. Pin it, as every other writer here does.
+        w = csv.writer(fh, lineterminator='\n')
+        w.writerow(['exon', 'M3_count', 'M3_competition_rank'])
+        for e in sorted(m3):
+            w.writerow([e, m3[e], r3[e]])
+    figures.m3_alternative_initiation(
+        L, ess, sum(m1.values()), sum(m2.values()), sum(m3.values()),
+        nterm_excluded, nterm_recovered, 'dmd_m3_alternative_initiation.png')
+
+    trials_csv = os.path.join(HERE, 'dmd_trial_landscape.csv')
+    if os.path.exists(trials_csv):
+        with open(trials_csv) as fh:
+            trial_rows = list(csv.DictReader(fh))
+        figures.trial_landscape(trial_rows, 'dmd_trial_timeline.png')
+        print(f'wrote dmd_trial_timeline.png from {len(trial_rows)} trial records')
+    else:
+        print('dmd_trial_landscape.csv absent; skipping trial figure')
+
+    print('\nwrote model2_ranks.csv, model3_ranks.csv, m2_sensitivity.csv, '
+          'dmd_rank_trajectory.png, dmd_m3_alternative_initiation.png')
     if args.clinvar:
         import clinvar_pilot
         clinvar_pilot.main(L, COORDS, essential_set(L))

@@ -1,0 +1,25 @@
+{
+ "m2_ranks": {
+  "51": 4,
+  "53": 4,
+  "44": 7,
+  "45": 14
+ },
+ "m2_rankable": 28,
+ "m3_rankable": 33,
+ "m3_total": 677,
+ "m3_ranks_dense_WRONG": {
+  "44": 6,
+  "51": 3,
+  "53": 3,
+  "45": 11
+ },
+ "m3_ranks": {
+  "51": 4,
+  "53": 4,
+  "44": 8,
+  "45": 16
+ },
+ "ranking_convention": "competition_rank (dmd_frame_analysis.competition_rank)",
+ "note": "m3_ranks_dense_WRONG was computed with dense ranking by a local helper and is retained only to document the error."
+}

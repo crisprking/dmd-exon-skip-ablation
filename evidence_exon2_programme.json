@@ -1,0 +1,34 @@
+{
+ "trial": {
+  "nct_id": "NCT04240314",
+  "title": "AAV9 U7snRNA Gene Therapy to Treat Boys With DMD Exon 2 Duplications.",
+  "intervention": "scAAV9.U7.ACCA",
+  "modality": "AAV9-delivered U7snRNA exon-skipping",
+  "phase": "PHASE1/PHASE2",
+  "status": "COMPLETED",
+  "start": "2020-01-15",
+  "completion": "2025-07-01",
+  "enrollment": 3,
+  "lead_sponsor": "Megan Waldrop",
+  "sponsor_class": "OTHER (investigator-sponsored)"
+ },
+ "critical_scope_note": "The trial targets exon 2 DUPLICATIONS, not deletions of exons 3-7. Wein 2014 showed exon 2 duplication ablates IRES activity whereas exon 2 deletion does not, which is why duplication is the therapeutic target: skipping the duplicated exon 2 creates the out-of-frame 5-prime transcript that activates the exon 5 IRES. A del3-7 patient has already deleted exon 5, so this programme does not apply to that genotype.",
+ "landscape_context": {
+  "total_dmd_studies_screened": 496,
+  "relevant_trials": 85,
+  "exon_skipping": 56,
+  "gene_transfer": 29,
+  "trials_by_target_exon": {
+   "51": 24,
+   "53": 15,
+   "44": 8,
+   "45": 4,
+   "2": 1
+  },
+  "largest_sponsor": "Sarepta Therapeutics, Inc. (26 trials)",
+  "ongoing": 30
+ },
+ "what_is_NOT_in_the_registry": "No registered trial targets del3-7 or exon 8 skipping. The exon-8-skip-amenable group is identified in registry/phenotype literature (PMID 29907980) and proposed as a multiexon-skipping target (PMID 27009627), but no interventional trial for it appears in ClinicalTrials.gov as of 2026-08-23.",
+ "accessed": "2026-08-23",
+ "source": "ClinicalTrials.gov API v2"
+}
